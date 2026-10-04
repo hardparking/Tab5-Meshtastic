@@ -109,3 +109,15 @@ Over BLE each characteristic carries a **raw protobuf** (no `0x94c3` framing —
 that's serial/TCP only). Handshake: connect → bond (PIN) → MTU exchange →
 discover chars → subscribe FromNum → write `want_config_id` → drain FromRadio
 until `config_complete_id` → steady-state poll.
+
+## License
+
+This project is licensed under the [GNU General Public License v3.0](LICENSE).
+
+Bundled third-party code keeps its own license:
+
+- `components/m5_tab5_component`, `components/m5_tab5_keyboard_component` —
+  M5Stack, MIT / Apache-2.0 (see SPDX headers)
+- `components/meshtastic_protos/nanopb` — nanopb, zlib license
+- `components/meshtastic_protos/proto` — generated from
+  [meshtastic/protobufs](https://github.com/meshtastic/protobufs), GPL-3.0
